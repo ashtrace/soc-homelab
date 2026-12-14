@@ -85,7 +85,7 @@ Expand-Archive Sysmon.zip -Force
 Set-Location C:\Windows\Temp\Sysmon\
 
 Invoke-WebRequest `
- https://raw.githubusercontent.com/olafhartong/sysmon-modular/refs/heads/master/sysmonconfig.xml `
+ https://github.com/olafhartong/sysmon-modular/releases/latest/download/sysmonconfig.xml `
  -OutFile sysmonconfig.xml
 
 .\Sysmon64.exe -accepteula -i sysmonconfig.xml
