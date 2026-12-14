@@ -33,6 +33,7 @@ Vagrant.configure("2") do |config|
   ########################################
   config.vm.define "win11" do |win|
     win.vm.box = "gusztavvargadr/windows-11"
+    win.vm.box_server_url = "https://registry.vagrant.gusztavvargadr.me"
     win.vm.hostname = "win11-endpoint"
 
     win.vm.network "private_network", ip: "192.168.56.30"
